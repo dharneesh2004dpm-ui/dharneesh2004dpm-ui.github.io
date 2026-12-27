@@ -1,0 +1,4 @@
+# app-ads.txt template for Giggle Snakes (https://dharneesh2004dpm-ui.github.io/app-ads.txt)
+# Replace pub-XXXXXXXXXXXXXXXX with your REAL Google AdMob Publisher ID from AdMob > Settings > Account information.
+# Uncomment the line below once you paste your real Publisher ID:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
